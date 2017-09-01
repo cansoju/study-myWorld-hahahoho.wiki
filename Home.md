@@ -254,7 +254,8 @@ View 도 .swift 로 구현
 
 --- [] 자료
 https://github.com/ourguide/iOS
-
+2017 iOS를 위한 나의 환경 ??
+Let's encrypt: https
 --- [] 첫째날, 둘째날 파일 (중복 가능성 있음)
 
 
